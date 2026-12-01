@@ -3,8 +3,6 @@
     "navidad-bonita":"Cajita mujer · Navidad bonita",
     "un-caprichito":"Cajita mujer · Un caprichito",
     "navidad-especial":"Cajita hombre · Navidad especial",
-    "un-detalle-para-el":"Cajita hombre · Un detalle para él",
-    "pequena-sorpresa":"Cajita hombre · Pequeña sorpresa",
     "navidad-divertida":"Caja navideña infantil con bolsita de sorpresas"
   };
   const form = document.getElementById('request-form');
