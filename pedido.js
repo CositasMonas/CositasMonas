@@ -2,13 +2,10 @@
   const products = {
     "navidad-bonita":"Cajita mujer · Navidad bonita",
     "un-caprichito":"Cajita mujer · Un caprichito",
-    "especial-ilusion":"Cajita mujer · Especial ilusión",
     "navidad-especial":"Cajita hombre · Navidad especial",
     "un-detalle-para-el":"Cajita hombre · Un detalle para él",
     "pequena-sorpresa":"Cajita hombre · Pequeña sorpresa",
-    "pequena-ilusion":"Cajita niños · Pequeña ilusión",
-    "navidad-divertida":"Cajita niños · Navidad divertida",
-    "regalo-magico":"Cajita niños · Regalo mágico"
+    "navidad-divertida":"Caja navideña infantil con bolsita de sorpresas"
   };
   const form = document.getElementById('request-form');
   const selected = products[new URLSearchParams(location.search).get('producto')];
